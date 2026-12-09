@@ -1,0 +1,9 @@
+service_id,category,service_name,usage_unit
+1,Compute,Virtual machine instances,instance-hour
+2,Storage,Object storage,GB-month
+3,Database,Managed relational database,instance-hour
+4,Networking,Data transfer,GB
+5,Containers,Container cluster,cluster-hour
+6,Serverless,Serverless functions,million-requests
+7,Monitoring,Monitoring metrics,metric-month
+8,CDN,Content delivery,GB
